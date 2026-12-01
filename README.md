@@ -92,22 +92,6 @@ Some design decisions:
 - **The streak calculation is a pure static function**, so it can be checked without a store or a clock.
 - **`ScreenshotMode`** (debug builds only) opens the app straight onto any screen with sample history. That makes App Store screenshots repeatable, and it's how the screenshots in this README were taken.
 
-## Getting Started
-
-1. Clone the repo and open `GuessTheMemory.xcodeproj` in Xcode.
-2. Select the **GuessTheMemory** scheme and an iOS 17+ simulator or device.
-3. Build and run. To test the Free Play purchase locally, set the scheme's StoreKit configuration to `Piece of the Past: Jigsaw.storekit`.
-
-### Regenerating screenshots
-
-In debug builds you can launch directly into any screen:
-
-```
--screenshot menu|game|solved|calendar|privacy|paywall
--screenshotPhoto /path/to/photo.jpg   # optional: use a real photo instead of the built-in art
--screenshotPrice '$0.99'              # optional: paywall price
-```
-
 ---
 
 Built by Nick Gordon.
