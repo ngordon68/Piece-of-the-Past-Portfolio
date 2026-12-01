@@ -51,7 +51,7 @@
          </BuildableReference>
       </BuildableProductRunnable>
       <StoreKitConfigurationFileReference
-         identifier = "../../GuessTheMemory/FreePlay.storekit">
+         identifier = "../../Piece of the Past: Jigsaw.storekit">
       </StoreKitConfigurationFileReference>
    </LaunchAction>
    <ProfileAction
